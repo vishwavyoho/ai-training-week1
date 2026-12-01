@@ -1,0 +1,13 @@
+id,name,department,salary,city,age,experience
+1,Arun,Sales,30000,Chennai,23,1
+2,Priya,HR,45000,Chennai,26,3
+3,Rahul,IT,60000,Bangalore,28,5
+4,Divya,IT,75000,Chennai,30,6
+5,Karthik,Finance,90000,Mumbai,35,10
+6,Meena,Sales,52000,Bangalore,27,4
+7,Suresh,IT,68000,Chennai,29,5
+8,Anitha,HR,48000,Mumbai,25,3
+9,Vijay,IT,,Chennai,24,2
+10,Ajay,Sales,42000,,25,2
+11,Kumar,HR,500000,Mumbai,40,15
+1,Arun,Sales,30000,Chennai,23,1

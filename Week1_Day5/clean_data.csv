@@ -1,0 +1,12 @@
+id,name,department,salary,city,age,experience,salary_outlier
+1,Arun,SALES,30000.0,Chennai,23,1,False
+2,Priya,HR,45000.0,Chennai,26,3,False
+3,Rahul,IT,60000.0,Bangalore,28,5,False
+4,Divya,IT,75000.0,Chennai,30,6,False
+5,Karthik,FINANCE,90000.0,Mumbai,35,10,False
+6,Meena,SALES,52000.0,Bangalore,27,4,False
+7,Suresh,IT,68000.0,Chennai,29,5,False
+8,Anitha,HR,48000.0,Mumbai,25,3,False
+9,Vijay,IT,56000.0,Chennai,24,2,False
+10,Ajay,SALES,42000.0,Chennai,25,2,False
+11,Kumar,HR,500000.0,Mumbai,40,15,True
